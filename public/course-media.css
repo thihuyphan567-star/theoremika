@@ -1,0 +1,75 @@
+/* A compact film shelf: no embeds, trackers, external fonts or autoplay. */
+.co-space .cine-shelf {margin-top:clamp(28px,3vw,48px);padding-top:24px;border-top:1px solid var(--line);scroll-margin-top:24px}
+.cine-head,.cine-tail,.cine-selector,.cine-tab,.cine-small,.cine-watch>summary,.cine-chapters button {display:flex;align-items:center}
+.cine-head {gap:16px;justify-content:space-between;flex-wrap:wrap;margin-bottom:17px}
+.cine-head h2 span {font:600 .65em var(--mono);letter-spacing:0;padding:4px 8px;vertical-align:middle;border-radius:8px;color:var(--deep);background:var(--soft)}
+.cine-selector {flex-wrap:wrap;gap:4px}
+.cine-selector button,.cine-chapters button {padding:9px 13px;border-radius:11px;font-size:14px;min-height:43px;line-height:1.35;color:var(--muted);font-weight:600}
+.cine-selector button:hover,.cine-chapters button:hover {background:var(--hover-row);color:var(--deep)}
+.cine-selector button[aria-pressed=true] {background:var(--ink);color:var(--paper)}
+.cine-gallery {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--co-gap)}
+.cine-card {display:flex;flex-direction:column;min-width:0;gap:13px;border-radius:15px;overflow:hidden;padding-bottom:5px}
+.cine-still {position:relative;display:block;overflow:hidden;border-radius:15px;background:#172853;aspect-ratio:16/9}
+.cine-still img {display:block;width:100%;height:100%;object-fit:cover;transition:transform .28s ease}
+.cine-start,.cine-still time {position:absolute;bottom:10px;display:grid;place-items:center}
+.cine-start {left:10px;width:35px;height:35px;box-shadow:0 2px 6px #0001;border-radius:50%;background:#fff;color:#152657}
+.cine-still time {right:10px;background:#0d193fec;color:#fff;padding:4px 7px;border-radius:7px;font:600 12px var(--mono)}
+.cine-card:hover img {transform:scale(1.035)}
+.cine-card:hover .cine-info b {color:var(--deep)}
+.cine-info {display:grid;gap:7px;align-content:start;line-height:1.4;justify-items:start}
+.cine-info b {font-weight:700;font-size:16px}
+.cine-course {font-size:13px;font-weight:600;color:var(--cover);padding:4px 8px;border-radius:7px;line-height:1.35;background:color-mix(in srgb,var(--cover) 8%,var(--paper))}
+:root[data-scheme=dark] .cine-course {color:var(--photo);background:color-mix(in srgb,var(--cover) 34%,var(--paper))}
+.cine-tail {margin-top:7px;justify-content:center}
+.cine-small {display:inline-flex;font:600 12px/1.35 var(--sans);letter-spacing:0;color:var(--deep);gap:3px;margin-left:7px;vertical-align:middle}
+.cine-lesson:not(:empty) {margin:20px 0}
+.cine-lesson .cine-watch {padding:0;scroll-margin-block-start:18px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--paper)}
+.cine-lesson .cine-watch+.cine-watch {margin-top:10px}
+.cine-watch>summary {list-style:none;padding:15px;gap:14px;font-weight:700;color:var(--ink);background:var(--hover-row);min-height:70px}
+.cine-watch>summary:hover {background:var(--soft)}
+.cine-watch>summary:focus-visible {outline-offset:-4px}
+.cine-watch>summary::-webkit-details-marker {display:none}
+.cine-watch>summary>svg {margin-left:auto}
+.cine-watch[open]>summary>svg {transform:rotate(180deg)}
+.cine-watch>summary .co-flex small {font-size:12px;color:var(--deep);font-weight:700}
+.cine-tab {flex:none;justify-content:center;width:40px;height:40px;background:var(--primary);color:var(--on-primary);border-radius:50%}
+.cine-stage video {display:block;max-width:100%;width:100%;height:auto;aspect-ratio:16/9;background:#0b1533}
+.cine-stage video::cue {font:normal 85%/1.3 sans-serif}
+.cine-stage .cine-error {padding:13px 15px;color:var(--hot);background:var(--warm)}
+.cine-credit {padding:11px 15px 3px}
+.cine-chapters {margin:10px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(223px,100%),1fr));gap:3px}
+.cine-chapters button {gap:10px;padding:10px 12px;font-size:13px;color:var(--ink);text-align:left}
+.cine-chapters time {font:700 12px var(--mono);color:var(--deep)}
+.cine-chapters [aria-current] {background:var(--soft);color:var(--deep)}
+.co-article .cine-caption {margin:12px 15px 6px;padding-top:3px;border-top:1px solid var(--line)}
+.cine-caption p {font-size:15px;margin-bottom:12px;color:var(--ink)}
+@media(max-width:850px){
+ .cine-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:620px){
+ .co-space .cine-shelf{margin-top:20px;padding-top:19px}
+ .cine-head{gap:9px;margin-bottom:15px}
+ .cine-selector{width:100%;flex-wrap:nowrap;gap:3px}
+ .cine-selector button{font-size:13px;padding:8px;flex:auto;min-height:41px}
+ .cine-gallery{grid-template-columns:minmax(0,1fr);gap:16px}
+ .cine-card{gap:11px}
+ .cine-card .cine-info{gap:4px}
+ .cine-still{border-radius:13px}
+ .cine-watch>summary{padding:12px;gap:10px}
+ .cine-watch>summary .co-flex b{font-size:14px}
+ .cine-tab{width:34px;height:34px}
+ .cine-credit{padding-inline:11px}
+ .cine-chapters{margin:8px}
+ .cine-chapters button{padding-inline:7px;min-height:44px}
+}
+@media(max-width:375px){
+ .cine-selector button{font-size:12px;padding:7px 4px}
+ .cine-small{margin-left:3px}
+}
+.cine-transfer {padding:16px;border:1px solid var(--line);border-radius:16px;margin:12px 15px 18px;background:var(--hover-row)}
+.cine-transfer p {margin:8px 0 12px;color:var(--ink);font-size:16px;line-height:1.55}
+.cine-transfer label {display:block;margin:10px 0 3px}
+.cine-transfer input {width:100%;margin:0;background:var(--paper);font-size:16px}
+.cine-transfer details summary {font-weight:600;min-height:44px;color:var(--deep);line-height:1.5;padding:10px 0}
+.cine-transfer small {display:block;color:var(--muted);font-size:13px;line-height:1.4}
+@media (max-width:480px) {.cine-transfer{padding:12px;margin:10px}}

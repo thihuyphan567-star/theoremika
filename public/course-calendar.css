@@ -1,0 +1,42 @@
+/* A course is still browsable without dates. When a schedule is present,
+   a compact strip shows the current week and the nearest work. */
+.cal-card{margin:0 0 var(--co-gap);padding:16px 20px;display:grid;gap:12px}
+.cal-head,.lesson-join,.cal-event{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.cal-title{min-width:min(100%,160px);flex:1;display:grid;gap:3px;line-height:1.42}
+.cal-title b{font-size:15px}
+.cal-title a,.cal-week-text,.cal-settings>summary,.cal-events summary{color:var(--deep);font-weight:700}
+.cal-title a:hover,.cal-event:hover span{text-decoration:underline;text-underline-offset:3px}
+.cal-card .cal-caption{font-size:12px}
+.cal-week-text{display:block;line-height:1.5;font-size:13px}
+.cal-week-text:empty{display:none}
+.cal-now:not([open]) .co-week-no{background:var(--soft);color:var(--deep);border-color:transparent}
+.co-space .cal-required{font-size:12px}
+.cal-meetings,.cal-events{border-top:1px solid var(--line);font-size:14px}
+.cal-meetings{margin-bottom:14px;border:none;border-radius:12px;background:var(--soft);padding:5px 12px}
+.cal-event{padding:10px 0;justify-content:space-between;line-height:1.4;gap:4px 12px;font-weight:600;min-height:44px}
+.cal-event+.cal-event,.cal-settings{border-top:1px solid var(--line)}
+.cal-event.is-late small{color:var(--hot);font-weight:700}
+.cal-settings>summary,.cal-events summary{align-content:center;cursor:pointer}
+.cal-settings>summary:hover,.cal-events summary:hover{color:var(--ink)}
+.cal-settings{padding-top:4px}
+.cal-form,.cal-mode{display:grid;gap:10px;min-width:0}
+.cal-mode{margin:10px 0 16px}
+.cal-fields,.lesson-link-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:6px 0}
+.lesson-link-fields{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cal-fields label,.lesson-link-fields label{min-width:0;font-size:14px}
+.cal-fields :is(input,select),.lesson-link-fields select{min-width:0;max-width:100%;box-sizing:border-box}
+.cal-preview{font-size:14px;padding:12px 14px;border-radius:12px;color:var(--deep);background:var(--soft)}
+.cal-check{flex-direction:row;align-items:center;gap:10px;cursor:pointer;min-height:36px;font-size:14px}
+.cal-check input{width:18px;height:18px;flex:none;margin:0}
+.cal-check input:disabled{cursor:default}
+.cal-card :is(.feedback,.cal-week-text):empty{display:none}
+.lesson-join small{overflow-wrap:anywhere}
+@media(max-width:720px){
+ .cal-card{padding:13px 15px;gap:9px}
+ .cal-fields{grid-template-columns:1fr}
+ .cal-event{display:grid}
+ .cal-head{gap:7px 10px}
+ .cal-title{min-width:min(100% - 50px,190px)}
+ .cal-download{min-height:40px}
+}
+@media(max-width:430px){.lesson-link-fields{grid-template-columns:1fr}}

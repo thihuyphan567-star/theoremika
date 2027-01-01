@@ -1,0 +1,1510 @@
+{
+  "release": "4.1.0",
+  "files": [
+    {
+      "path": ".dockerignore",
+      "sha256": "666f4550864f5e1ba4f5adeea46c77ea0f12dd3bbc1a0343d51a52e0b15b527c",
+      "bytes": 100
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "5d4966ea00332bdfd1162e90a27e46830b26c893e2b3aed726bfe60b7964855d",
+      "bytes": 79
+    },
+    {
+      "path": "BACKUP-WINDOWS.cmd",
+      "sha256": "1f66528ec04bc910f84806f80b9bbb3ab3cf26430845bdf7ce6ee716e5deb483",
+      "bytes": 342
+    },
+    {
+      "path": "COURSE_API.md",
+      "sha256": "e8998ff138bfc6fd9de4a558ddef9af61be94d753ee8ef5863af46d1840e613a",
+      "bytes": 10493
+    },
+    {
+      "path": "Dockerfile",
+      "sha256": "290c7280c24b130439d7c6a42d9bba21a7461e7c0acdd4d19ebb37be657a36ae",
+      "bytes": 846
+    },
+    {
+      "path": "QA.md",
+      "sha256": "2440f29ffc5f2cfbfe717859ac4f2e7de6489db286dbca2f04acfe2ec6fa40cf",
+      "bytes": 5472
+    },
+    {
+      "path": "README.md",
+      "sha256": "f8ac0c581b976d9dcc1a0734edd85cba76815362fa01df9c1764c0255980c4ae",
+      "bytes": 7682
+    },
+    {
+      "path": "START-DEMO-WINDOWS.cmd",
+      "sha256": "7ac4327078c9a4343aaf3336b4693dbb58e1af4e3a5db6776270613efbf43cdb",
+      "bytes": 746
+    },
+    {
+      "path": "START-WINDOWS.cmd",
+      "sha256": "ab17fbe9390cef90f9042be7ddabad2aa94022024cfa367f3d06c345d42fb8d4",
+      "bytes": 1127
+    },
+    {
+      "path": "client/app.ts",
+      "sha256": "e9874afbf9cba8159bdf6f219083ef52b7c5814c21dd56d946e65c2d16bcc810",
+      "bytes": 35217
+    },
+    {
+      "path": "client/classroom.ts",
+      "sha256": "e2a16ae2362b5015dcf9922f13a47a7b656b1572acd5e1b6085b83e2bf070d92",
+      "bytes": 17342
+    },
+    {
+      "path": "client/course-atlas.ts",
+      "sha256": "17e289dee83eeb76d6b0c4cf60b778021ad894137ebb11d166f318824101a611",
+      "bytes": 20012
+    },
+    {
+      "path": "client/course-calendar.ts",
+      "sha256": "dedcbfdf7a7943817050b48a977f7e82b7e999f502e2bdbfdf17a9826aa532a5",
+      "bytes": 12963
+    },
+    {
+      "path": "client/course-cycle.ts",
+      "sha256": "85ec33a0547081c68f35b59e4ecaa3d5cdd49f1bbcbe191d1a4f2903bfe45053",
+      "bytes": 31251
+    },
+    {
+      "path": "client/course-desk.ts",
+      "sha256": "621bb29725167c7b328be760b88cd03917421bbae94cc10c7a913e4e53ac4823",
+      "bytes": 6738
+    },
+    {
+      "path": "client/course-illustrations.ts",
+      "sha256": "c9e02f8edc5b843fd70bc8762c6e5b0f61cec1f1d80f674ca9957f147bb12646",
+      "bytes": 109245
+    },
+    {
+      "path": "client/course-media.ts",
+      "sha256": "079b5c3b70875b67a08a32cd595727af1504017c76623763f0946b522dc42c14",
+      "bytes": 11614
+    },
+    {
+      "path": "client/courses-run.ts",
+      "sha256": "1582ad1277bef484a7ef249e4f361037c34962016ad534c642e17c35306f9194",
+      "bytes": 45237
+    },
+    {
+      "path": "client/courses-text.ts",
+      "sha256": "a7188f65523957d7ef4d562a8b8118a90f7bc20e8798d984b0848f061b9930a7",
+      "bytes": 19969
+    },
+    {
+      "path": "client/courses.ts",
+      "sha256": "070f010f07635b676dc990fa5dd8357ad5c88360d32342e037ac2ca8ddb2e299",
+      "bytes": 67245
+    },
+    {
+      "path": "client/drafts.ts",
+      "sha256": "29110fc080b84b77d3ac8763954f1f02d493edee4e5979d7721f885e2e0d5a15",
+      "bytes": 2841
+    },
+    {
+      "path": "client/hub.ts",
+      "sha256": "71df50d99b862ee20088d369c44d5e9395f3fb389ea050946b776a0d449f7994",
+      "bytes": 28146
+    },
+    {
+      "path": "client/identity.ts",
+      "sha256": "81847e586bd99d4d0e452b5df1666e518f26c194e5c68a9f5802b3b5b5b6cf29",
+      "bytes": 28040
+    },
+    {
+      "path": "client/lab-next.ts",
+      "sha256": "f9a45de0c7657e95c9d84280228f367c83501300dec3312865e01c1eb879a459",
+      "bytes": 34422
+    },
+    {
+      "path": "client/lab-section.ts",
+      "sha256": "553ea1d54b06f675b815cc00a6c36583cbb6741aa8bf564e7cb3a5dedfbc4aa5",
+      "bytes": 37208
+    },
+    {
+      "path": "client/learning.ts",
+      "sha256": "14b12f00518a820d0cc2bdeca0e31eaa8dbf45a987ab7f629fca7fa97e799d12",
+      "bytes": 25321
+    },
+    {
+      "path": "client/studio.ts",
+      "sha256": "897ca08ed1e3f6f2b756133b04d049d21a140b2492e1fd6a3751c30dbdae0b32",
+      "bytes": 20942
+    },
+    {
+      "path": "client/theme.ts",
+      "sha256": "0c41501949f637309242b127634344b8437c084c6adf81aef27654801391178d",
+      "bytes": 1100
+    },
+    {
+      "path": "client/ui.ts",
+      "sha256": "a51d0c6859108575568976229cd2c5bef598189b81e3e7568c52338a80e01e49",
+      "bytes": 36348
+    },
+    {
+      "path": "compose.demo.yaml",
+      "sha256": "95570045f005be20aba35808f4c750b15dc1e6f1d9071c11db6b0b3e439c716b",
+      "bytes": 427
+    },
+    {
+      "path": "compose.ops.yaml",
+      "sha256": "652411ce4ccbb86b15dd6b39007df1dd53d0fe6270b731ec586b6f057d9b5f15",
+      "bytes": 577
+    },
+    {
+      "path": "compose.yaml",
+      "sha256": "8d2ab729012a7bf72f16789186c9168628edbba307652a0bd8f6bb1d7698a72e",
+      "bytes": 833
+    },
+    {
+      "path": "content/CONTRACT.md",
+      "sha256": "6fe801bb95c1184d1c6734daba82f46978e5c380068103db7dad9ff61ff47580",
+      "bytes": 3170
+    },
+    {
+      "path": "content/base/README.md",
+      "sha256": "bd39aac81ab118ff397030cebd101148f255787ac311c2457a1d1940689862b5",
+      "bytes": 12984
+    },
+    {
+      "path": "content/base/bank.py",
+      "sha256": "3d181936ef6e46d48f718de25edbbd2144e98fce674885d0b20f92cedf72627d",
+      "bytes": 95422
+    },
+    {
+      "path": "content/base/build.py",
+      "sha256": "fd7e9e1b513c8eaf4521aaa2eb44367e929a18011271ac1fbdcdac1b4065fa9d",
+      "bytes": 20471
+    },
+    {
+      "path": "content/base/controls.py",
+      "sha256": "5fd45568501e891781ca65a686bed97bfc43795c6319664d8e314e8bb0b5b985",
+      "bytes": 15974
+    },
+    {
+      "path": "content/base/course.json",
+      "sha256": "53b0cd14dbbbfc13b248dbd1236a9c606fdaada5049f4130ff5a490583c8dc6c",
+      "bytes": 2117148
+    },
+    {
+      "path": "content/base/detail.py",
+      "sha256": "792bbb5abe40b2c8a14a66c929941582a778db0420559836d6eaf0f26001d337",
+      "bytes": 27886
+    },
+    {
+      "path": "content/base/editorial.py",
+      "sha256": "734ce6e6652eea8855cc53875638b727f5adddb13cea579bab70234e7a6d547c",
+      "bytes": 2723
+    },
+    {
+      "path": "content/base/guided.py",
+      "sha256": "3ed340d972c59dc3e0979d752f7fa4bd3c142aa22c64d666c0b8dc331e886960",
+      "bytes": 30843
+    },
+    {
+      "path": "content/base/lessons.py",
+      "sha256": "cf7b0422eefec2363329d183a03dcf86bb61319e7062dbeeeaf456a2d5f826f5",
+      "bytes": 102257
+    },
+    {
+      "path": "content/base/mocks.py",
+      "sha256": "09259576a40e7d9791c4fd66bbe4cd8fa946adb737563276ed179f6f19e90720",
+      "bytes": 35059
+    },
+    {
+      "path": "content/base/qa.py",
+      "sha256": "0d1644b2088239b3c399b6efdd15ae4bdb69bb2c6b64ffd3f3fa49502bd82ce5",
+      "bytes": 20053
+    },
+    {
+      "path": "content/base/route.py",
+      "sha256": "561c6896729577ca2adb262c18411bad96157f93948d6ceb395527b4499dac31",
+      "bytes": 18029
+    },
+    {
+      "path": "content/oge/build.py",
+      "sha256": "b0f1c7f243e66120da951f351d74b507ad9835f1d412f747be75542860976ea3",
+      "bytes": 17984
+    },
+    {
+      "path": "content/oge/core.py",
+      "sha256": "2e49f5982def2793e0c3a3fdf42c35a778b50d6f0719e4ce5175128bf7067cd3",
+      "bytes": 8564
+    },
+    {
+      "path": "content/oge/course.json",
+      "sha256": "0a5a1020a722f2515b4ce82fb137070e921f309bf47c6e1e1b8368200eda2818",
+      "bytes": 1983170
+    },
+    {
+      "path": "content/oge/deepen.py",
+      "sha256": "c2450dc456bc2027ffef965aab3640edb4a51f2cd455fcd7c50f77384f189247",
+      "bytes": 52170
+    },
+    {
+      "path": "content/oge/examples.py",
+      "sha256": "7fae06679be3d481d403f30a1be6d68eefd4dce6931e6e4f01110ee4d45cff22",
+      "bytes": 20696
+    },
+    {
+      "path": "content/oge/exams.py",
+      "sha256": "f1abf5f8b5b60a4c2ac7944872a617ffc798be77fb3d331a05783429038cf8f9",
+      "bytes": 54769
+    },
+    {
+      "path": "content/oge/lessons.py",
+      "sha256": "2183eaccae0db756edd43a64f62e7ed5c9c79877b3c35411f6c5e78b964e521f",
+      "bytes": 75131
+    },
+    {
+      "path": "content/oge/schedule.py",
+      "sha256": "8e919153a849ecc803b187d54790aa385aa859f189e0a09e128a0ea287e610a3",
+      "bytes": 15286
+    },
+    {
+      "path": "content/oge/shorts.py",
+      "sha256": "97e04e87f398e5cb9a6c904d9754af39ac0a22ca5d5c06500aa906be3f96c0fb",
+      "bytes": 68082
+    },
+    {
+      "path": "content/oge/starter.py",
+      "sha256": "dbe20a2e7445570860448f802aa9947730481bee58add816fb1d85ba0f6e1260",
+      "bytes": 24099
+    },
+    {
+      "path": "content/oge/verify.py",
+      "sha256": "70d892771f3a6db4ae27e59c39fded4ab8f701ca7d49fc881e0cb27240626a9a",
+      "bytes": 14720
+    },
+    {
+      "path": "content/oge/written.py",
+      "sha256": "1b3ec9b5ff7c8ed003b3f093facaea662eddf601c2d221365465f53d908012c1",
+      "bytes": 41494
+    },
+    {
+      "path": "content/profile/README.md",
+      "sha256": "dcaec2cd16c3bc6aefa2bc4d2b5589607a76053d80d357c9db6d985430f02820",
+      "bytes": 7220
+    },
+    {
+      "path": "content/profile/advanced.py",
+      "sha256": "af706253e982ec536b2ba584a53d31418f89961fcd3a2a2d4328f5d03571af90",
+      "bytes": 38735
+    },
+    {
+      "path": "content/profile/build.py",
+      "sha256": "c76ded1fb463598443eff7fb89407fd17b6d90026acde1b7ae583acc10d77f65",
+      "bytes": 17189
+    },
+    {
+      "path": "content/profile/common.py",
+      "sha256": "123fafecb9520b7b249dd1fa0ea6ee17531a428d86cc8919391f6efec50a0b5f",
+      "bytes": 12488
+    },
+    {
+      "path": "content/profile/course.json",
+      "sha256": "5e43ed79744935a16fa9edfb52db808e59b3cdf04b6017b7112e98710770001e",
+      "bytes": 2053914
+    },
+    {
+      "path": "content/profile/finals.py",
+      "sha256": "1c10090fead3834c350fb474b77d4af6d74c942ffbe6b506cecbc265ec1a1572",
+      "bytes": 59632
+    },
+    {
+      "path": "content/profile/lessons.py",
+      "sha256": "79f0959b65b80a4fb7212b3fed1aa370c50b79263689ad7634afc1ad8c90d2a6",
+      "bytes": 113332
+    },
+    {
+      "path": "content/profile/practice.py",
+      "sha256": "0f1bf4144d92de93caafa4c2575c8fcf48747e73a5bf30884168224516154b02",
+      "bytes": 69706
+    },
+    {
+      "path": "content/profile/transfer.py",
+      "sha256": "1b8150fc93044a7ca26f71d818c3048462f6e58eec441c04fd2b31180cc4c6fd",
+      "bytes": 17796
+    },
+    {
+      "path": "content/profile/verify.py",
+      "sha256": "0fcc445232f75d9baaf2a58ead4ea5fd3b7b735b802b8acdd7c57f596418b40e",
+      "bytes": 7491
+    },
+    {
+      "path": "content/profile/verify_geometry.py",
+      "sha256": "254dac65a7e2d958e4871dfa59ced0120bf9be8a6868130ad3e07f2aa97c0272",
+      "bytes": 10480
+    },
+    {
+      "path": "content/profile/week2.py",
+      "sha256": "cf59084268d5a0fa907de7ba995d65b4fa83e33cf6228efb8d1f879c39abcf40",
+      "bytes": 10820
+    },
+    {
+      "path": "db/001.sql",
+      "sha256": "93541101d1bcf9289c5011586df03ec31fa2212750448dc6649f0dcb5541396d",
+      "bytes": 4093
+    },
+    {
+      "path": "db/002.sql",
+      "sha256": "a5a3ebe81a34d50372b5bbb0ba0e82279f5ddd181bafe2ca65645d2d18d0818e",
+      "bytes": 5759
+    },
+    {
+      "path": "db/003.sql",
+      "sha256": "f1dafbc13c53c181789506bd34ba9d0fc06b5d4f6aedfae1055f4763f8158376",
+      "bytes": 3045
+    },
+    {
+      "path": "db/004.sql",
+      "sha256": "bb6c7de066e6aefe434e5217b60d66121ec1c78c64fe61944d2be102e2beb269",
+      "bytes": 8126
+    },
+    {
+      "path": "db/005.sql",
+      "sha256": "11c3ca245478614f3d799704604826601f84bfc4b1ef5e42ae94f2606b4cf297",
+      "bytes": 1401
+    },
+    {
+      "path": "db/006.sql",
+      "sha256": "4ecf47e6e8889a4bdb33071af4ede62727ad567c5c2ca51341342ae4c971fae6",
+      "bytes": 4123
+    },
+    {
+      "path": "db/007.sql",
+      "sha256": "00a732f24dbe1553822f13944fb99b1088c326a62b75a6b54d865886c6c2e147",
+      "bytes": 1595
+    },
+    {
+      "path": "db/008.sql",
+      "sha256": "49c0af02c6ff9a344bf438db0300418e4260bdb9af920feb85e3415e9bd7ddd6",
+      "bytes": 1818
+    },
+    {
+      "path": "db/009.sql",
+      "sha256": "206fd33a43ef95ddf9927cc7668e110e18c1432b2cc58073dc32e4c7fb23abbb",
+      "bytes": 604
+    },
+    {
+      "path": "docs/AUTHORING.md",
+      "sha256": "2315ae69e6c7128fa236cfb9a3e22879a5677c91b03ebff4cd90416365049b86",
+      "bytes": 4485
+    },
+    {
+      "path": "docs/CALENDAR.md",
+      "sha256": "c230a57ce554324cf2fa0d2a4c999ddfb0fa10be94f14213c6ce12dfe7d8976b",
+      "bytes": 9677
+    },
+    {
+      "path": "docs/COURSES.md",
+      "sha256": "6d55375d3eb03f7eb4916120aab1661c83084e1df93d93c0c5372c80446e26d0",
+      "bytes": 12355
+    },
+    {
+      "path": "docs/DEPLOYMENT.md",
+      "sha256": "3ac8fd119c31e1ecdd16d907d7179aba00380cd564731eb3a58d9224ff24b30a",
+      "bytes": 4482
+    },
+    {
+      "path": "docs/OPERATIONS.md",
+      "sha256": "398b4c381b8d3088b1e05ab309220185260f4498a7efe98f31904369d0ba12a6",
+      "bytes": 18316
+    },
+    {
+      "path": "docs/RELEASE-AUDIT.md",
+      "sha256": "298c8e830dd41bcc949a2136e270797646afcf090f233364a6685d7ffcc42990",
+      "bytes": 12093
+    },
+    {
+      "path": "docs/RELEASE-SUMMARY.md",
+      "sha256": "fcbf6ce3b696a6a04d755da696aaedb33169c3a849d774667f9686a3513ad3c2",
+      "bytes": 2951
+    },
+    {
+      "path": "docs/REVIEW-4.1.md",
+      "sha256": "3c07fac09b4db28edb09235bf6eb242f747023c154727855dfa135e2ecd9d0c5",
+      "bytes": 3298
+    },
+    {
+      "path": "docs/programmes/EGE-Base-2027-audited.md",
+      "sha256": "ba837e27a2e083f1d492483f53422d01060cfcc8c1c6e10fb53e55629ff82252",
+      "bytes": 108908
+    },
+    {
+      "path": "docs/programmes/EGE-Profile-2027-audited.md",
+      "sha256": "21204d7e7285698ac0a3bb01fa88e296fb6544c37d7b1124d59f31d603624d96",
+      "bytes": 99462
+    },
+    {
+      "path": "docs/programmes/OGE-2027-audited.md",
+      "sha256": "f6e201fbf12384edd7fabd8dfd59caa633f731d4c63ab3917355dc7a107a49a3",
+      "bytes": 116638
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "b7a0ec4bba5180f78815082ce5dd91c8c6e173fdb44359b75918293bf517c50a",
+      "bytes": 25112
+    },
+    {
+      "path": "package.json",
+      "sha256": "55231e1de3e4893bab3ddc40f61026fae1f577647dcb7960fd938ef511fcd669",
+      "bytes": 500
+    },
+    {
+      "path": "public/Manrope-OFL.txt",
+      "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b",
+      "bytes": 4387
+    },
+    {
+      "path": "public/app.js",
+      "sha256": "ceb718a17a455fe52c98e8b31ccd6c2816275d1ab69d6e9a4cfa44ceef5b4c58",
+      "bytes": 43855
+    },
+    {
+      "path": "public/classroom.js",
+      "sha256": "9218226dbb774215cbabf8ce2cb535ed3949d3df740ff67a84fc8808deeb82ed",
+      "bytes": 18451
+    },
+    {
+      "path": "public/course-atlas.css",
+      "sha256": "8f324087212714a3497d0e783ecb3fa4e64119ce8dca6abacfe6250b1386101c",
+      "bytes": 16340
+    },
+    {
+      "path": "public/course-atlas.js",
+      "sha256": "d23ad25d39df3b0b0912ab24e54d325ebb178d74ca8778479c2c079c69caa7bc",
+      "bytes": 21871
+    },
+    {
+      "path": "public/course-calendar.css",
+      "sha256": "04f6f591ea7ea2df981955da33a315dbce212855ab8e4093e03a1d20dd8a7f40",
+      "bytes": 2671
+    },
+    {
+      "path": "public/course-calendar.js",
+      "sha256": "2590c6d11a5fddb5fec701c19a91f0907393f6c14bff1f7c52400ba85bf0b83f",
+      "bytes": 13784
+    },
+    {
+      "path": "public/course-cycle.css",
+      "sha256": "665b113bab9b88de13f20f0a0baee217ff6a4db9ce1d3554f31c4887f89c74f9",
+      "bytes": 6004
+    },
+    {
+      "path": "public/course-cycle.js",
+      "sha256": "454353f9808a3ec2216a45754b87b40c245711171177b70ec3c32b11a409ed3d",
+      "bytes": 31722
+    },
+    {
+      "path": "public/course-desk.css",
+      "sha256": "8062949b50b696aff73e8352deec5e1ed60293d534fbad321cc99a1f8c0ce736",
+      "bytes": 1682
+    },
+    {
+      "path": "public/course-desk.js",
+      "sha256": "1f7e2147c516eb1b992986f5dae53864764b78265107b5ff01573a9c3fbb16a6",
+      "bytes": 6183
+    },
+    {
+      "path": "public/course-illustrations.js",
+      "sha256": "8777b5a067dcd2eb03c75c228ad8b871f3f774212f7a0e88116eba65be75813b",
+      "bytes": 116960
+    },
+    {
+      "path": "public/course-media/base-digits.jpg",
+      "sha256": "248b94c196badd63470bd2408cc8026dfef97eedb3e803de780e9885b3e877b2",
+      "bytes": 120325
+    },
+    {
+      "path": "public/course-media/base-digits.mp4",
+      "sha256": "5af78da722b767e142a448e705c0e370b72d0d8b5b014b1ec1f8aa2e921cf84b",
+      "bytes": 953994
+    },
+    {
+      "path": "public/course-media/base-digits.vtt",
+      "sha256": "976e57e173c7aa7d1a0158c0001bafd83137a2918e29a3248b1a0360601f4e1a",
+      "bytes": 2018
+    },
+    {
+      "path": "public/course-media/base-mixture.jpg",
+      "sha256": "40f700fda76b6efeab523d01eb6f05bcefaf230cb6686b697a9222301faed881",
+      "bytes": 120594
+    },
+    {
+      "path": "public/course-media/base-mixture.mp4",
+      "sha256": "36d0bf55c93669c86ddd8328170fe97ab88aaf9d4f30be237880cfca1ff5422d",
+      "bytes": 1154577
+    },
+    {
+      "path": "public/course-media/base-mixture.vtt",
+      "sha256": "604cad728496b0ffb619e45ded61c983c31714803d41f13b50bcf9e22cc3b238",
+      "bytes": 2138
+    },
+    {
+      "path": "public/course-media/base-packs.jpg",
+      "sha256": "1f44642f49449d3bcf1a830a0edc8ca1bc9ecdfef8958b325b73abb7803bb414",
+      "bytes": 135697
+    },
+    {
+      "path": "public/course-media/base-packs.mp4",
+      "sha256": "cbd40539369db03cdcc82f314c15e47003158f94afbd177f5b4eee3f051a6586",
+      "bytes": 1071117
+    },
+    {
+      "path": "public/course-media/base-packs.vtt",
+      "sha256": "e0a3a2b9184abc89a1d60873034958f7b34dde57a253b49cdce4ccf966f2714d",
+      "bytes": 1963
+    },
+    {
+      "path": "public/course-media/base-slope.jpg",
+      "sha256": "8ff0c564eb5e011fa166dff762d1ddfaf9097c52f204833551751f60f9c32737",
+      "bytes": 115802
+    },
+    {
+      "path": "public/course-media/base-slope.mp4",
+      "sha256": "2fd97cf170df3657d4d283dd2b5a2066f2ff4e9e56e730584bc697cb51b7a44b",
+      "bytes": 1061774
+    },
+    {
+      "path": "public/course-media/base-slope.vtt",
+      "sha256": "cdd9404c0584e799ff5cf2d457037576f044b2bae6d4c69e00907f6b8cdb41a9",
+      "bytes": 2167
+    },
+    {
+      "path": "public/course-media/base-speed.jpg",
+      "sha256": "6b31184db639b790ca7ba8e2ed1c7e52e10e4b980c520dbed416e7a3ac19350e",
+      "bytes": 115860
+    },
+    {
+      "path": "public/course-media/base-speed.mp4",
+      "sha256": "7fe546983cffb753d94232bcdab120d1a707ce4af74d6f79e06d7bfbbf960b88",
+      "bytes": 988996
+    },
+    {
+      "path": "public/course-media/base-speed.vtt",
+      "sha256": "64e54b5f86b87a44eec57fb9b6c1385d1ceb5e43cf44f25de8d9b4fbf1fe16b3",
+      "bytes": 2054
+    },
+    {
+      "path": "public/course-media/base-tank.jpg",
+      "sha256": "5a75810fd09644f44026eaa2c79b9a6a16fa7edc7f00e02e0ec393a4c46d4670",
+      "bytes": 112388
+    },
+    {
+      "path": "public/course-media/base-tank.mp4",
+      "sha256": "ff05ca0698135b27e31a8495b48f5155f06828d44b59acd3e122a2048a0dff29",
+      "bytes": 1240025
+    },
+    {
+      "path": "public/course-media/base-tank.vtt",
+      "sha256": "19b1aeb3d9a1e57a25d76e0b4f412ae48764c58559f2a80c2321e4962b452887",
+      "bytes": 2150
+    },
+    {
+      "path": "public/course-media/base-tariffs.jpg",
+      "sha256": "4cbbf4049bf7cdedb61a9cf9d75eb47d8194441dad14f9dd6e713acd7afc3a6b",
+      "bytes": 120641
+    },
+    {
+      "path": "public/course-media/base-tariffs.mp4",
+      "sha256": "69c6f7472ef5f3c1a5bd96684d32dc424f8eba0af8df77a0a80b6bc63aa52aeb",
+      "bytes": 1159787
+    },
+    {
+      "path": "public/course-media/base-tariffs.vtt",
+      "sha256": "4db4b70ff01cb6f9e8cf539464da0fbc0f3249e8ca34316c389228d3a8980d53",
+      "bytes": 2314
+    },
+    {
+      "path": "public/course-media/base-volume.jpg",
+      "sha256": "c00603838ec31fd62ee9484014ebeeb71fe5ec3ca5410366864fa68946eee010",
+      "bytes": 115426
+    },
+    {
+      "path": "public/course-media/base-volume.mp4",
+      "sha256": "54c659576303df6bf6154df223be397f56b2460dd8e3d50c6e510ee68174cb59",
+      "bytes": 1319689
+    },
+    {
+      "path": "public/course-media/base-volume.vtt",
+      "sha256": "5f115a3da086451ccf5f29ac570cc14ba50b344d4360c086d0e0cd6f5b0770b6",
+      "bytes": 2005
+    },
+    {
+      "path": "public/course-media/manifest.json",
+      "sha256": "fe0665a8c5ffa22d4326e1652319f9ce1ddf987e9524bf50209707efba454852",
+      "bytes": 71369
+    },
+    {
+      "path": "public/course-media/oge-circle.jpg",
+      "sha256": "5a879a58eea9bf8f065af3804586b3649ed3c47f3633f13d329dd6011427276e",
+      "bytes": 121234
+    },
+    {
+      "path": "public/course-media/oge-circle.mp4",
+      "sha256": "0a24c3e9d312e14d9101e00c32c0e1fc8887d6182a5e385cf1d9aad0919330fa",
+      "bytes": 1065191
+    },
+    {
+      "path": "public/course-media/oge-circle.vtt",
+      "sha256": "e3d024a97917863a1944fa4eb48d6d90d408e0653691c93384f493b75d0cffd8",
+      "bytes": 1882
+    },
+    {
+      "path": "public/course-media/oge-discount.jpg",
+      "sha256": "56a82ec4bc0098823cdf4a0c46c7a182576d491b50667b58ee8f42fcfa03da5d",
+      "bytes": 123264
+    },
+    {
+      "path": "public/course-media/oge-discount.mp4",
+      "sha256": "beee2f2eb2c41316525412be7da96dfe01c4910d7750f4a4935c62e8da4b257f",
+      "bytes": 1071867
+    },
+    {
+      "path": "public/course-media/oge-discount.vtt",
+      "sha256": "d1cc826054207c8c3d2c72b4f8278bffd1b07247043514c1ecdcd55ec78e28a4",
+      "bytes": 2061
+    },
+    {
+      "path": "public/course-media/oge-grid.jpg",
+      "sha256": "e7a36b1cb37b21d6d31e8ce8c7d499fd19df25732b1bd1462e8c2d9488be56ea",
+      "bytes": 114311
+    },
+    {
+      "path": "public/course-media/oge-grid.mp4",
+      "sha256": "827adda72850d23fd9f32818b851cc8587d3584062f5b0bf8916108542cbbc29",
+      "bytes": 934019
+    },
+    {
+      "path": "public/course-media/oge-grid.vtt",
+      "sha256": "7a9834fca8361ba7d7478d6d0b8f87797d3954f9ca5b88f44b8c9b6d5d6a5c32",
+      "bytes": 1833
+    },
+    {
+      "path": "public/course-media/oge-height.jpg",
+      "sha256": "9ed65f7e7a91a5361dd6e1e8ddc6163cacea55a76bceba74e16c220caf073e7e",
+      "bytes": 111929
+    },
+    {
+      "path": "public/course-media/oge-height.mp4",
+      "sha256": "d5b2cdec58a5349aeda5e7a3211c7d49d8c8d6a7f6ec91750b17f51797dfe940",
+      "bytes": 1128211
+    },
+    {
+      "path": "public/course-media/oge-height.vtt",
+      "sha256": "3082646ef573b5dbdf038151dc3cedfb2ab98a18159720bbeae619065a1509ec",
+      "bytes": 1939
+    },
+    {
+      "path": "public/course-media/oge-hole.jpg",
+      "sha256": "2b3edee04d468de8d53cd84368a045bc3111d2eb0beafc8e931313809dd178f5",
+      "bytes": 111961
+    },
+    {
+      "path": "public/course-media/oge-hole.mp4",
+      "sha256": "b4d3261333ab71fa4d3f07a9a64871b3f32cf1548cf8fc872bc2e2e0bb647e90",
+      "bytes": 999009
+    },
+    {
+      "path": "public/course-media/oge-hole.vtt",
+      "sha256": "fb70b9b0aca563a5ed6ba1b859264edad33bee4e4b40aa7ac1bc2dbdca985b1b",
+      "bytes": 1957
+    },
+    {
+      "path": "public/course-media/oge-series.jpg",
+      "sha256": "986d1febed3f8feae9c869d4d4488dfcf92a55a160bfd5198c71f0b02e87690d",
+      "bytes": 132873
+    },
+    {
+      "path": "public/course-media/oge-series.mp4",
+      "sha256": "37c82c425f0005ecd813bce13aee6c632a234ca6947b534cc6f63461113cd249",
+      "bytes": 1060696
+    },
+    {
+      "path": "public/course-media/oge-series.vtt",
+      "sha256": "ac5a06701a9ed711221b1b5f007c8097712dd7eeef2c4a3446baec3b4dd484a9",
+      "bytes": 2054
+    },
+    {
+      "path": "public/course-media/oge-signs.jpg",
+      "sha256": "ddf9e95df54add0dda46fb9420d3ed2758541d45691e1c796e2881e1133325ae",
+      "bytes": 115933
+    },
+    {
+      "path": "public/course-media/oge-signs.mp4",
+      "sha256": "010e59d4694ff969fd5712b955812a7c57b3d742bf5848928fed3c1f91ed8a6e",
+      "bytes": 964570
+    },
+    {
+      "path": "public/course-media/oge-signs.vtt",
+      "sha256": "1765ba7ec419fb33399e138cfaf0b7bca2559bcd2eda153b029acc67f6019322",
+      "bytes": 1911
+    },
+    {
+      "path": "public/course-media/oge-square.jpg",
+      "sha256": "1f984223421cc439759b73c48ace1af7d6c369e12ec4105007a74f95afd1f324",
+      "bytes": 119693
+    },
+    {
+      "path": "public/course-media/oge-square.mp4",
+      "sha256": "0896ab9cbb04c9abb1aaa9272c052dced3b549d87a82869e2911a7790ba68031",
+      "bytes": 1057494
+    },
+    {
+      "path": "public/course-media/oge-square.vtt",
+      "sha256": "348d4d7a81d45dc5f714dae6ad96af6ba42f036e704f50efa400ef198001d2ad",
+      "bytes": 1916
+    },
+    {
+      "path": "public/course-media/profile-absolute.jpg",
+      "sha256": "648778bdb5eddc8c11faa9895a53955941f5432b8bbd50ce252bb1437a6f9adf",
+      "bytes": 120306
+    },
+    {
+      "path": "public/course-media/profile-absolute.mp4",
+      "sha256": "5267d1f6f47ebaeaeb51e2680ec22d2a354dd7acd8fa2a7933ac8cb7d5e8ca4c",
+      "bytes": 1139862
+    },
+    {
+      "path": "public/course-media/profile-absolute.vtt",
+      "sha256": "ac32588ffc823b2208a08b6646736dcb7c4ca817f89105d05a87df8b6e80e384",
+      "bytes": 1998
+    },
+    {
+      "path": "public/course-media/profile-integral.jpg",
+      "sha256": "55a13d5d7e56f4cd68c1e7c3c5432a14c7b3aeb18372bcc3171456dab5c4c3e4",
+      "bytes": 119128
+    },
+    {
+      "path": "public/course-media/profile-integral.mp4",
+      "sha256": "c692213569ada54e9f17d849b5c8c1cb5333cbf20bfa2addc2af803c86016e99",
+      "bytes": 1104009
+    },
+    {
+      "path": "public/course-media/profile-integral.vtt",
+      "sha256": "e2a3ba6525dc4d996b96a101ab1402481cce8786166cd3e13ebe21c1f2db19ba",
+      "bytes": 2135
+    },
+    {
+      "path": "public/course-media/profile-loan.jpg",
+      "sha256": "48f2ec1c56d6648326d437eccb862f4c565463ddb273287f66a120ed2417e854",
+      "bytes": 120312
+    },
+    {
+      "path": "public/course-media/profile-loan.mp4",
+      "sha256": "6544bf26017adf8569ce543ceddf02566f2f6cc98d4548fbccdc7874b28ffbd1",
+      "bytes": 1157540
+    },
+    {
+      "path": "public/course-media/profile-loan.vtt",
+      "sha256": "5f91ba4c54688b6e1a7c312a2d9e87a4f19a1f7eb124622b412b2eeb7c5a7c55",
+      "bytes": 2292
+    },
+    {
+      "path": "public/course-media/profile-parameter.jpg",
+      "sha256": "7360733f05d8e3e93d7c72f4b79ccb01aa9d56430522e6a192a70d45974f6052",
+      "bytes": 112740
+    },
+    {
+      "path": "public/course-media/profile-parameter.mp4",
+      "sha256": "be6ee514dfa0084b475356891054429872c09f441093c6995e85caf9809234c7",
+      "bytes": 1151676
+    },
+    {
+      "path": "public/course-media/profile-parameter.vtt",
+      "sha256": "7a600d955877f5d47129e7bb538729c6f5c959c85709fcc04b82f07f253a8432",
+      "bytes": 2182
+    },
+    {
+      "path": "public/course-media/profile-power.jpg",
+      "sha256": "02fcd7b5ea6f2d24c067f03126dfd0779c69cc86dc7d483e9d11a586b9abe27d",
+      "bytes": 116059
+    },
+    {
+      "path": "public/course-media/profile-power.mp4",
+      "sha256": "6ea32d68effb18252e48dcb48d02f4ca01fac2424c912e681df3b8692f462e95",
+      "bytes": 1054395
+    },
+    {
+      "path": "public/course-media/profile-power.vtt",
+      "sha256": "33466a4e1960ab218c7ffed3e1f2c010d5de55c23e916225a85b9be06d365e48",
+      "bytes": 2079
+    },
+    {
+      "path": "public/course-media/profile-tangent.jpg",
+      "sha256": "fcf338eed3a775ad4ceef38897de6633e207af8e6b909f564a0065c3bf42a247",
+      "bytes": 111840
+    },
+    {
+      "path": "public/course-media/profile-tangent.mp4",
+      "sha256": "52ee9022ea21243be65ca62b1df5c242b450f992a54c2f0fadd4ddadadd35e27",
+      "bytes": 1218596
+    },
+    {
+      "path": "public/course-media/profile-tangent.vtt",
+      "sha256": "f831b1a4d4297fd0fea94dca759a51e00cec384ee607503443623634e9aabf35",
+      "bytes": 1976
+    },
+    {
+      "path": "public/course-media/profile-tree.jpg",
+      "sha256": "b6c59fde4af36d1bf842901150ec12b481ac8c38242a2bca501bf00ae6022073",
+      "bytes": 117539
+    },
+    {
+      "path": "public/course-media/profile-tree.mp4",
+      "sha256": "8d294d85fd82d90fdbc1c26bb5366b53ab9c7058832fdf3dc3ada2de9e5f0506",
+      "bytes": 1157734
+    },
+    {
+      "path": "public/course-media/profile-tree.vtt",
+      "sha256": "808991c866986eae8d2cee3f1d2901d398a38295136ba0c8446a7103eac64805",
+      "bytes": 2162
+    },
+    {
+      "path": "public/course-media/profile-trig.jpg",
+      "sha256": "358cfd2b365d5d3c2256132c778792f70e454471d12b417c51a7f6ce9b5414db",
+      "bytes": 134071
+    },
+    {
+      "path": "public/course-media/profile-trig.mp4",
+      "sha256": "2bf595f680d35c78982315c8e2c886b92ec0ef20c74d11eb8a076e1fe9a0b9d9",
+      "bytes": 1174961
+    },
+    {
+      "path": "public/course-media/profile-trig.vtt",
+      "sha256": "1d3aee215fdb68993f76e0f7e1c1d0f56a237289977929edddb5413540930a3f",
+      "bytes": 2151
+    },
+    {
+      "path": "public/course-media.css",
+      "sha256": "df51d4ecc32c00e14a977e71eef82c8008f839d3e81adad2fe4ef7efa5a115f7",
+      "bytes": 5635
+    },
+    {
+      "path": "public/course-media.js",
+      "sha256": "1a8efcd329ddfd47746536d94b23756392af870e668ac6634ccc87509ec72f6a",
+      "bytes": 12516
+    },
+    {
+      "path": "public/courses-run.js",
+      "sha256": "a60c446117c9306e344bc6eeaeb2dff45f3e0dcb4d0db5ea6c200783cd3cbbda",
+      "bytes": 53811
+    },
+    {
+      "path": "public/courses-text.js",
+      "sha256": "9e59a379de055e5c4fcac47109a0c4fbadb148660d5f5b700e0e445fa2916c48",
+      "bytes": 17735
+    },
+    {
+      "path": "public/courses.css",
+      "sha256": "1b6b77846530222e66f2371bda0f5a0ed17daac726a5d7bdd8486fd15ac3589b",
+      "bytes": 44884
+    },
+    {
+      "path": "public/courses.js",
+      "sha256": "0644c607b3bf321df79f7f9e29b147841419f233e1e8f0a757e66f094f005e0a",
+      "bytes": 76821
+    },
+    {
+      "path": "public/dashboard.css",
+      "sha256": "baebb44cd47f99c43f088d59221571dc05f124737ea05d7495f838e1445dd1b2",
+      "bytes": 28031
+    },
+    {
+      "path": "public/drafts.js",
+      "sha256": "83446cc7e320d0e022bd561d41194ee09349e064d18ab8cba326adaafaf902eb",
+      "bytes": 3101
+    },
+    {
+      "path": "public/fence.svg",
+      "sha256": "2b20d4ae442bff6d740b45582781c707ad2d63e7ddee0e71e8c12d671e7e32ea",
+      "bytes": 4761
+    },
+    {
+      "path": "public/hub.js",
+      "sha256": "3bbae5d61ee6a5bbe25786368e89f33e8bdb1e551da3162d1fdbca824e80f111",
+      "bytes": 30073
+    },
+    {
+      "path": "public/identity.js",
+      "sha256": "faebc4f3429e0ffe02180924fb48dfd92395da3bdae4dda4d243c18fb9543fc5",
+      "bytes": 30041
+    },
+    {
+      "path": "public/index.html",
+      "sha256": "67d40095ae5f286128c9633fa81aac8ecba5aaf26093497965e2acaea1352e09",
+      "bytes": 1758
+    },
+    {
+      "path": "public/lab-next.css",
+      "sha256": "1f203f984a2dc172e72bef32fbe251f159331f4ffe55d04b0b57a43b8871939a",
+      "bytes": 16590
+    },
+    {
+      "path": "public/lab-next.js",
+      "sha256": "6b1ec96f84f39f9ba78f3d2c27d4a9310a6bc786c10436a2562768c2e12e016c",
+      "bytes": 38078
+    },
+    {
+      "path": "public/lab-section.css",
+      "sha256": "93a1e7fb7149ff039433721b6499179b7fc41f9487ef3433ffbb957ddbfd203d",
+      "bytes": 13635
+    },
+    {
+      "path": "public/lab-section.js",
+      "sha256": "1406754362a5e4d279831d57d6ebc2ec3894236ab2596dbbbb55c5825c3d9493",
+      "bytes": 42758
+    },
+    {
+      "path": "public/learning.js",
+      "sha256": "5fc3da516cb416cf9bbf412d807a612097a0bf13df89f9b52bb70ae1a352c3d5",
+      "bytes": 26227
+    },
+    {
+      "path": "public/manrope-bold.woff2",
+      "sha256": "939f2be34127cf6fd811912c0325a790a2acc671cb1b583a91b9dae0c7e52e66",
+      "bytes": 31580
+    },
+    {
+      "path": "public/manrope-regular.woff2",
+      "sha256": "5b2bc8c5f256b6e0fc20c6accbdd41bd8c1bb37d1324117da786915bbbbfb256",
+      "bytes": 31264
+    },
+    {
+      "path": "public/mark.svg",
+      "sha256": "3d8ef9be020cdd6ef7ca919c13694e1701bce538637a1caa5f3490c7713dad72",
+      "bytes": 564
+    },
+    {
+      "path": "public/next.css",
+      "sha256": "edd6fd4edd111de70f57a20480327d2427830e5448b3a3119db5e8657435e4b6",
+      "bytes": 22684
+    },
+    {
+      "path": "public/skills-next.css",
+      "sha256": "81a3b1d08c662b58360514ef17f824d4ba7c0d6f8b25aa763dc3cb9b9a49c71a",
+      "bytes": 20533
+    },
+    {
+      "path": "public/studio.js",
+      "sha256": "c930f2bd6613c5fe71739af85efb0195fb97326a5d5d43a12b90b4ba94ab4575",
+      "bytes": 21784
+    },
+    {
+      "path": "public/style.css",
+      "sha256": "b6a28bc625dfd703522436de00db80ef84ddf33fa7086664831f0ab28365edfc",
+      "bytes": 13920
+    },
+    {
+      "path": "public/surface.svg",
+      "sha256": "93baeed99487238899a354163545c1f7502c9321a2f9c2fe07e49be41220897d",
+      "bytes": 3579
+    },
+    {
+      "path": "public/theme.js",
+      "sha256": "f4fdaa446b4908d15bf065c6f5667a0d89215255ffa0a2ab963fdb6b6554f482",
+      "bytes": 1228
+    },
+    {
+      "path": "public/ui.js",
+      "sha256": "faf510019631280c8dd55fd48217339a6a08a2fa4d0f91ede731523851051db8",
+      "bytes": 34208
+    },
+    {
+      "path": "public/vendor/katex/LICENSE",
+      "sha256": "766ccc1f306c885aa45542a9846bbd0a505b27a0374f146778171c2254ce18e3",
+      "bytes": 1107
+    },
+    {
+      "path": "public/vendor/katex/fonts/KaTeX_AMS-Regular.woff2",
+      "sha256": "0cdd387c9590a1a9f9794560022dbb59654a7d86f187aa0c81495ad42d3a7308",
+      "bytes": 28076
+    },
+    {
+      "path": "public/vendor/katex/fonts/KaTeX_Caligraphic-Bold.woff2",
+      "sha256": "de7701e42cf1f4cf0b766c03fb27977207eee2f4fd5d76fa82188406da43ea4c",
+      "bytes": 6912
+    },
+    {
+      "path": "public/vendor/katex/fonts/KaTeX_Caligraphic-Regular.woff2",
+      "sha256": "5d53e70ad607c2352162dec9e0923fb54ecdafaccbf604cd8dcf7d00facb989b",
+      "bytes": 6908
+    },
+    {
+      "path": "public/vendor/katex/fonts/KaTeX_Fraktur-Bold.woff2",
+      "sha256": "74444efd593c005e3f4573b44524704c0af0a937fe911cca9e94068d0d140d3f",
+      "bytes": 11348
+    },
+    {
+      "path": "public/vendor/katex/fonts/KaTeX_Fraktur-Regular.woff2",
+      "sha256": "51814d270d06ff0255dba0799994fa4d8c84d11f09951d47595f4abb1f3602dc",
+      "bytes": 11316
+    },
+    {
+      "path": "public/vendor/katex/fonts/KaTeX_Main-Bold.woff2",
+      "sha256": "0f60d1b897938ec918c8ce073092411baf9438f6739465693ff18b0f9d20b021",
+      "bytes": 25324
+    },
+    {
+      "path": "public/vendor/katex/fonts/KaTeX_Main-BoldItalic.woff2",
+      "sha256": "99cd42a3c072d918f2f44984a807cf7aa16e13545fd0875fc07c6c65f99e715b",
+      "bytes": 16780
+    },
+    {
+      "path": "public/vendor/katex/fonts/KaTeX_Main-Italic.woff2",
+      "sha256": "97479ca6cce906abc961ecac96faa5f9ca2e61b8e7670d475826bcdee9a7c267",
+      "bytes": 16988
+    },
+    {
+      "path": "public/vendor/katex/fonts/KaTeX_Main-Regular.woff2",
+      "sha256": "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866",
+      "bytes": 26272
+    },
+    {
+      "path": "public/vendor/katex/fonts/KaTeX_Math-BoldItalic.woff2",
+      "sha256": "dc47344dbb6cb5b655c8460d561f4df5f501b90c804ad3c6cec65fe322351ab1",
+      "bytes": 16400
+    },
+    {
+      "path": "public/vendor/katex/fonts/KaTeX_Math-Italic.woff2",
+      "sha256": "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264",
+      "bytes": 16440
+    },
+    {
+      "path": "public/vendor/katex/fonts/KaTeX_SansSerif-Bold.woff2",
+      "sha256": "e99ae51144bf1232efcc1bfe5add36262c6866b0faab24fa75740e1b98577a62",
+      "bytes": 12216
+    },
+    {
+      "path": "public/vendor/katex/fonts/KaTeX_SansSerif-Italic.woff2",
+      "sha256": "00b26ac825e2095056396e0553b8ac26d3f8ad158c3826e28b4c45b385c4714a",
+      "bytes": 12028
+    },
+    {
+      "path": "public/vendor/katex/fonts/KaTeX_SansSerif-Regular.woff2",
+      "sha256": "68e8c73ef42afd3ccec58bf0fba302cce448938e7fc020a5e31f8a952eee1342",
+      "bytes": 10344
+    },
+    {
+      "path": "public/vendor/katex/fonts/KaTeX_Script-Regular.woff2",
+      "sha256": "036d4e95149b69ff9bcc0cd55771efeb25ffa3947293e69acd78d5ac328c684b",
+      "bytes": 9644
+    },
+    {
+      "path": "public/vendor/katex/fonts/KaTeX_Size1-Regular.woff2",
+      "sha256": "6b47c40166b6dbe21a5dfca7718413f2147fd2399be1ba605d8ad39cedf25dfe",
+      "bytes": 5468
+    },
+    {
+      "path": "public/vendor/katex/fonts/KaTeX_Size2-Regular.woff2",
+      "sha256": "d04c54219f9eaec6d4d4fd42dfb28785975a4794d6b2fc71e566b9cd6db842dd",
+      "bytes": 5208
+    },
+    {
+      "path": "public/vendor/katex/fonts/KaTeX_Size3-Regular.woff2",
+      "sha256": "73d591271b1604960cb10bb90fee021670af7297017e0e98480b332d11f51995",
+      "bytes": 3624
+    },
+    {
+      "path": "public/vendor/katex/fonts/KaTeX_Size4-Regular.woff2",
+      "sha256": "a4af7d414440a1c1790825cfb700cf9cf43b0f2c4b04f0ebc523011ad9853ec0",
+      "bytes": 4928
+    },
+    {
+      "path": "public/vendor/katex/fonts/KaTeX_Typewriter-Regular.woff2",
+      "sha256": "71d517d67827787cfabdf186914cc3358eda539e37931941f2b2fd4a21f68c0b",
+      "bytes": 13568
+    },
+    {
+      "path": "public/vendor/katex/katex.min.css",
+      "sha256": "c9eac1c75c95f7dcbb6db0210cf0a49a150d07aaf599292e5f9ca099c596a119",
+      "bytes": 21693
+    },
+    {
+      "path": "public/vendor/katex/katex.min.js",
+      "sha256": "a29d2961d3146de5949d78ac7c1a9d93ae54955bad22a6db4fbe836e88e8bf48",
+      "bytes": 272537
+    },
+    {
+      "path": "samples/create-pack.mjs",
+      "sha256": "d30d1b36fb1c5b035a7ec63e384c65b3a68b984ba62c5caebdae59fdba089329",
+      "bytes": 976
+    },
+    {
+      "path": "samples/generated.json",
+      "sha256": "e2a7778b633c7438c866ff2a879942129d9ea792b51f0a6afad05e495976a78a",
+      "bytes": 2352
+    },
+    {
+      "path": "samples/lesson.json",
+      "sha256": "b5c6a2612efe7884a814121b98d90425c882d6080927930b1e128e451d8185be",
+      "bytes": 1596
+    },
+    {
+      "path": "server/access.mjs",
+      "sha256": "2fde147ad824359dfe747b7446093b3d33b68d3128681c5b20fa6847d80d352c",
+      "bytes": 10271
+    },
+    {
+      "path": "server/common.mjs",
+      "sha256": "519f2636e07f1cd4a01bd16900d373f951e209f379b3fc93da24d7272e4cf93f",
+      "bytes": 2219
+    },
+    {
+      "path": "server/course-assets.mjs",
+      "sha256": "60325d39eee394a872270a19dcb262dce3246de0245dffe4a9bf5db65faea8df",
+      "bytes": 2916
+    },
+    {
+      "path": "server/course-calendar.mjs",
+      "sha256": "ce757f8fb786a8d2847513e9f75666b8862993e038ef3589ce7b630df1cf6737",
+      "bytes": 12010
+    },
+    {
+      "path": "server/course-cycle.mjs",
+      "sha256": "4164291616f61e8d8b32a1f9effcc710c8d79aa47806984bacb5e8693c84a128",
+      "bytes": 43921
+    },
+    {
+      "path": "server/course-desk.mjs",
+      "sha256": "ad6004b2400077c062b98177d5b35512a1ba2b73388db180d41f343cdce7d2d6",
+      "bytes": 3461
+    },
+    {
+      "path": "server/course-ops.mjs",
+      "sha256": "78a8b09a029f3fee9667f3e411fe2d9bfcddd05fd1f3fdfe3f6060c0b1e8dc2c",
+      "bytes": 18315
+    },
+    {
+      "path": "server/courses-access.mjs",
+      "sha256": "193db6f5efddaae70fb29db6363ab8022d41469f00eadc97384cf78dd7f794e4",
+      "bytes": 7041
+    },
+    {
+      "path": "server/courses-catalog.mjs",
+      "sha256": "964941dd7bf283c8d11f91937f43318e62ba6f62aabfe866bac6c5fa823eaf51",
+      "bytes": 13483
+    },
+    {
+      "path": "server/courses-runs.mjs",
+      "sha256": "9f4b9cdf3173dd5041c42427460c3d08e5966eb46a705b82867b3ea4a88f871e",
+      "bytes": 21382
+    },
+    {
+      "path": "server/courses-skills.mjs",
+      "sha256": "7b59add9ed49d7b78dd8cb2de88595926ba9d9ed037ccd6cf0e98d209ab7225a",
+      "bytes": 13835
+    },
+    {
+      "path": "server/courses.mjs",
+      "sha256": "fa4bd3e392e5c1eb85ca8054fc370f419810ef03f454f01c42556bdd2a10b232",
+      "bytes": 13725
+    },
+    {
+      "path": "server/education.mjs",
+      "sha256": "a9da9cdd3c671dc039a7ebca9a6e24955afd2121685b604ddd49ea00079e8807",
+      "bytes": 12248
+    },
+    {
+      "path": "server/fixtures.mjs",
+      "sha256": "250f51b5ff55e7583623465ec006ff86683516cebc680246a7669aeb8812a289",
+      "bytes": 6677
+    },
+    {
+      "path": "server/groups.mjs",
+      "sha256": "89393b3b5e21c96bca221bc2656930e35287eb4a77d4c2b81286151e08dc5ce9",
+      "bytes": 9043
+    },
+    {
+      "path": "server/identity.mjs",
+      "sha256": "d76d2093b3b6069dd6e0cb861d7119deecadb01e9613a8d705d2bb8f59521e0d",
+      "bytes": 16188
+    },
+    {
+      "path": "server/index.mjs",
+      "sha256": "f6734463229462a16fd8f004ef7ad5befe275712bf38e840372080c9772e5db2",
+      "bytes": 613
+    },
+    {
+      "path": "server/learning-fixtures.mjs",
+      "sha256": "cbef05a152d1c2f50cca191dc3a322372e627127c10ad60e093cedc49a1afb16",
+      "bytes": 7917
+    },
+    {
+      "path": "server/learning-state.mjs",
+      "sha256": "3ae3e5299afad7f018290904c0629c86e03f54534854ec7ff6ef2a4438d3a0af",
+      "bytes": 12648
+    },
+    {
+      "path": "server/learning.mjs",
+      "sha256": "ea5ba2fd6bf8917e89faa2e3173c49f557938a4956199c5dc603d316bc8f3af3",
+      "bytes": 8539
+    },
+    {
+      "path": "server/photo-pdf.mjs",
+      "sha256": "1f2ad8cef967cc48e915c932980d7b357cdbfbe8a4720991b609d98ed188e825",
+      "bytes": 2009
+    },
+    {
+      "path": "server/provision.mjs",
+      "sha256": "214cad86b585efc5bac6fe0812975641b1860b06512be8dee35c2a05d9a8f625",
+      "bytes": 1813
+    },
+    {
+      "path": "server/runtime-mode.mjs",
+      "sha256": "551faf148440c1d6a12592e37d31acc5e3a7fdf3e2d447313c1c13192ec18c5e",
+      "bytes": 1939
+    },
+    {
+      "path": "server/service.mjs",
+      "sha256": "9c20444bfac4c9ff4dbbb76c7d88fbd2dcc67e96ccbe7cb006118b7dd252c515",
+      "bytes": 12211
+    },
+    {
+      "path": "server/studio.mjs",
+      "sha256": "1fcd2b8825a1e34275d20cdc803e9eaf2c0a0da69bfcdb1f68eac907e70d81ac",
+      "bytes": 11596
+    },
+    {
+      "path": "tests/course-assets.test.mjs",
+      "sha256": "7a45a97df4e2b4ed8388b230876a018684d1b15c13cdc653b2c01efc25994d07",
+      "bytes": 635
+    },
+    {
+      "path": "tests/course-calendar-ui.test.mjs",
+      "sha256": "2b6a76728e6b2e98d798fe793fe6854d5dc36ad58ab54c26a5f84b55d9d7b63f",
+      "bytes": 6739
+    },
+    {
+      "path": "tests/course-calendar.test.mjs",
+      "sha256": "96dfef6eee6ede2e85b0ec949957a8272d7563a022ec7827c5242e0f73de18bb",
+      "bytes": 12154
+    },
+    {
+      "path": "tests/course-cycle-ui.test.mjs",
+      "sha256": "bf23d09c80d3f7ed092e8ce7a79e39138338e54692b092747ec417a1616192bc",
+      "bytes": 8184
+    },
+    {
+      "path": "tests/course-cycle.test.mjs",
+      "sha256": "dbb5e42854e367e8446ba1fd040fac3c6a5361c9f539d3bf762b5b9841cdaf55",
+      "bytes": 27727
+    },
+    {
+      "path": "tests/course-fixture.mjs",
+      "sha256": "839b5e3d4a38727e55f64ae6535cafc953f9e7c39942d67d0470f501f4d51205",
+      "bytes": 4651
+    },
+    {
+      "path": "tests/course-migrate.test.mjs",
+      "sha256": "1668935364b60b9eb7e55d3618274c6a8547ee7fc925ce2900ccd72d5ab6ec08",
+      "bytes": 2849
+    },
+    {
+      "path": "tests/course-quality.test.mjs",
+      "sha256": "3e26ec4379ecaee28b256bc82df0e22fda0e63a6682e35bff1510977dd8a0481",
+      "bytes": 12701
+    },
+    {
+      "path": "tests/course-release-real.test.mjs",
+      "sha256": "92eca3dc148e576b86cfb9b784e3abef3a7a2eb69de551ab1b6efc3673a54437",
+      "bytes": 10328
+    },
+    {
+      "path": "tests/course-server.test.mjs",
+      "sha256": "f4ef8d52d09b9bff6d6e8c95952bfd5590f521daf6b9429ce014f71505d454bc",
+      "bytes": 34541
+    },
+    {
+      "path": "tests/course-ui.test.mjs",
+      "sha256": "c0bdb71a706aadb38dbb37bff2985481b7b9157aa46b5f3da91b1e1c1a94cd70",
+      "bytes": 19295
+    },
+    {
+      "path": "tests/groups.test.mjs",
+      "sha256": "8ad13bdb17fc654b616217fdfcf9a049e95e15cb05b5b05670eea1ecf47e8377",
+      "bytes": 12049
+    },
+    {
+      "path": "tests/identity-client.test.mjs",
+      "sha256": "874c2f1ea35468c4e9ea8f1b3ec42b9d432ea9f6632829bc30b2a03a1a4d7ddf",
+      "bytes": 3794
+    },
+    {
+      "path": "tests/integration.test.mjs",
+      "sha256": "53e36e6dd207f59007e61368bb38f2949421ce014e48525cae503a52aaf8e761",
+      "bytes": 8215
+    },
+    {
+      "path": "tests/learning.test.mjs",
+      "sha256": "6b4e1095b618fb4edf458265819d0bf8d1d7b8ac9c6f65ded9482676fd273b1a",
+      "bytes": 13560
+    },
+    {
+      "path": "tests/ops.test.mjs",
+      "sha256": "2d8a7c15128f2871f10c33bcba3a4c687c71675a6455b966a7bedc33427f279b",
+      "bytes": 10739
+    },
+    {
+      "path": "tests/release-audit.test.mjs",
+      "sha256": "4c61aa5f5b4f6548cc094e50e47db2b32e12e0a00704301c08f1a33a09ed62af",
+      "bytes": 18289
+    },
+    {
+      "path": "tests/runtime-mode.test.mjs",
+      "sha256": "78a87d3d6d143d04e5c237549922243b63a5a03f83cb3a580fa7c962a1c7b1b4",
+      "bytes": 1152
+    },
+    {
+      "path": "tests/section.test.mjs",
+      "sha256": "73825005749d641d59cd76d6f6152c698694ca7722ada00221916c17a772ac4d",
+      "bytes": 1104
+    },
+    {
+      "path": "tools/course-audit.mjs",
+      "sha256": "4d16077d81647863b230b2884562846ca3855332fade304dc6ac73d86be9d924",
+      "bytes": 6954
+    },
+    {
+      "path": "tools/course-bank-lab/README.md",
+      "sha256": "0d7e322280885cd0f03d49f22696459abf2b76b5e26211d6ce2f1618984940b5",
+      "bytes": 11018
+    },
+    {
+      "path": "tools/course-bank-lab/base_lab.py",
+      "sha256": "10f34a9e23cd087e660c73f12d9c259010b520045faeff76c4aa93c42fb17e07",
+      "bytes": 49836
+    },
+    {
+      "path": "tools/course-bank-lab/check_base.py",
+      "sha256": "ba9ff9c2a1db21e858f1e05a34b67c6eda712fb7db3cc06dfb9b6947f8621ba9",
+      "bytes": 6162
+    },
+    {
+      "path": "tools/course-bank-lab/check_oge.py",
+      "sha256": "8b69b77fc9d480c519af03efd82d7521daf0d2d76922ff555c500b2cda8e5679",
+      "bytes": 5776
+    },
+    {
+      "path": "tools/course-bank-lab/check_profile.py",
+      "sha256": "ad71ccd1664c747ead15c1b7252f3a9d0d20ce065e9c696183e22e586fcf26fc",
+      "bytes": 463
+    },
+    {
+      "path": "tools/course-bank-lab/check_profile_advanced.py",
+      "sha256": "f96b82a2d16aa0582b2ea56b375d110558fbd4f8b60873212a2694381a65a2d4",
+      "bytes": 8297
+    },
+    {
+      "path": "tools/course-bank-lab/check_profile_first.py",
+      "sha256": "b79dbd9f5ce37ca5ed4e6ef178a29558c71c281829a7752305b08c81f1dbe0c2",
+      "bytes": 6213
+    },
+    {
+      "path": "tools/course-bank-lab/core.py",
+      "sha256": "30d4059f4a678b7d7c14eccd9a83dcd6b6cf313435c69550863cef2b278edc54",
+      "bytes": 13416
+    },
+    {
+      "path": "tools/course-bank-lab/dev.py",
+      "sha256": "19b3fb4fd4c717d06fa6a532bd1fe703f7387f31bb6c4010c948fa7a302b019e",
+      "bytes": 1133
+    },
+    {
+      "path": "tools/course-bank-lab/oge_lab.py",
+      "sha256": "0e5e9b1f78498161e0e5be45b5daa86e2f8f5670def6bf9587f098c2977dbd2f",
+      "bytes": 43627
+    },
+    {
+      "path": "tools/course-bank-lab/profile_advanced.py",
+      "sha256": "0a54cf578d53bba1f7647e5b340773f012ea4c5cfaa6a5b11eea9a6b21554ab1",
+      "bytes": 38826
+    },
+    {
+      "path": "tools/course-bank-lab/profile_lab.py",
+      "sha256": "2eb8a2a136f9d3b76b82796fbb809221ca65a8973d4acccd0eecd97707fd9083",
+      "bytes": 25639
+    },
+    {
+      "path": "tools/course-bank-lab/routes.py",
+      "sha256": "137c547f0f38299fb569b379a48bf22b835895920befcf67977f31cb3d67b582",
+      "bytes": 1792
+    },
+    {
+      "path": "tools/course-bank-lab/run.py",
+      "sha256": "c2b0d81841f107aa35be677f82c19740b203d9e6a3836a49e6cb3d1fd07fb579",
+      "bytes": 8203
+    },
+    {
+      "path": "tools/course-video/README.md",
+      "sha256": "3cb8dcbfa28c08e85103650c79582308210fe1dcae2409522048993fd16c2ce8",
+      "bytes": 6578
+    },
+    {
+      "path": "tools/course-video/checks.txt",
+      "sha256": "20788e33e19121e024b1d6cb6c9cfc02838fa15a3ed93673a892f4d15c500a18",
+      "bytes": 8948
+    },
+    {
+      "path": "tools/course-video/drawing.py",
+      "sha256": "6ada56af6741f96bc2c5a93185d8259302f9935a9e62a5d0cc9db6b7f09f9b15",
+      "bytes": 8207
+    },
+    {
+      "path": "tools/course-video/plots.py",
+      "sha256": "ec8fb8f09377822c127c1303bc61d8e2b9a1c810bbeacfc70efb0363f3e202de",
+      "bytes": 23989
+    },
+    {
+      "path": "tools/course-video/render.py",
+      "sha256": "8e402a2fe0b22f478e5a95e2b6d08f429dd3fe034e5f42d3553751f15efba235",
+      "bytes": 5688
+    },
+    {
+      "path": "tools/course-video/speech.py",
+      "sha256": "59c9906e1e15185d611898db694ec8605ab57526740f502dea46447c5411d1ad",
+      "bytes": 2233
+    },
+    {
+      "path": "tools/course-video/stories.py",
+      "sha256": "657f2538948e2ef338ca7fa3e1f0cba22c338a64e2a0b03a17aeb0da07b77d17",
+      "bytes": 1515
+    },
+    {
+      "path": "tools/course-video/stories.txt",
+      "sha256": "076d93cf8a6f3301e6bfc0d0568e73df2fc292241db74217ff5c6f287c29244e",
+      "bytes": 59979
+    },
+    {
+      "path": "tools/course-video/verify.py",
+      "sha256": "00b296dafb28f60dc7f17ab8aa160e4cb802a974d01457eb157348abb8342b89",
+      "bytes": 7184
+    },
+    {
+      "path": "tools/media-release-audit.mjs",
+      "sha256": "41e588e3817e4c6e22f2317c8946a73df17b8dcc665435c4a4a0ccf837d32190",
+      "bytes": 2293
+    },
+    {
+      "path": "tools/ops-backup-test.mjs",
+      "sha256": "38d8df644d538c2140a5639175d374c89162b368b9673d2dfb5d4c3f84ec0cb3",
+      "bytes": 6418
+    },
+    {
+      "path": "tools/ops-backup.sh",
+      "sha256": "4e2d914585e0eec3b1e0f082fb64719196844c10fef93fbb643b4216dca6abea",
+      "bytes": 7348
+    },
+    {
+      "path": "tsconfig.json",
+      "sha256": "59eb7e378d591a3a4e69878860316f702488ff60a1b81a26034eb9532cf74f25",
+      "bytes": 252
+    }
+  ]
+}

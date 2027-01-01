@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 360" fill="none">
+ <title>Теоремика · Атлас знаний</title>
+ <defs>
+  <linearGradient id="l" x1="60" y1="140" x2="237" y2="177" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#f8f6ea"/><stop offset=".65" stop-color="#fff"/><stop offset="1" stop-color="#b3c9ff"/>
+  </linearGradient>
+  <linearGradient id="r" x1="210" y1="149" x2="402" y2="205" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#819def"/><stop offset=".22" stop-color="#d5e0ff"/><stop offset=".9" stop-color="#fffcf0"/>
+  </linearGradient>
+  <linearGradient id="pg" x1="212" y1="80" x2="170" y2="245" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#fff"/><stop offset="1" stop-color="#cfdcff"/>
+  </linearGradient>
+ </defs>
+ <g stroke="#c6d9ff" stroke-width="1.25">
+  <circle cx="224" cy="176" r="151" stroke-dasharray="3 5" opacity=".8"/>
+  <circle cx="224" cy="176" r="129" opacity=".42"/>
+  <ellipse cx="225" cy="177" rx="219" ry="73" transform="rotate(-23 225 177)" opacity=".8"/>
+ </g>
+ <path d="M56 172q79-4 173 24 93-37 156-37l20 106q-113 26-171 39c-9 5-18 5-28 0L42 272Z" fill="#102a90" opacity=".75"/>
+ <path d="M54 156q102-29 172 20 80-62 162-59l16 137q-86 11-172 35-11 13-27 4L42 248Z" fill="#193290" stroke="#cfddff" stroke-width="2"/>
+ <g stroke="#b6ceff" stroke-width="1.5">
+  <path d="M62 146Q141 118 226 166Q303 114 385 114L399 250Q322 242 219 290Q137 253 48 244Z" fill="#4560bc"/>
+  <path d="M64 142Q141 110 226 163Q303 104 384 110L397 246Q322 235 219 288Q137 246 50 240Z" fill="#4560bc"/>
+  <path d="M66 138Q141 102 226 160Q303 94 383 106L395 242Q322 228 219 286Q137 239 52 236Z" fill="#4560bc"/>
+  <path d="M68 134Q141 94 226 157Q303 84 382 102L393 238Q322 221 219 284Q137 232 54 232Z" fill="#4560bc"/>
+  <path d="M70 130Q141 86 226 154Q303 74 381 98L391 234Q322 214 219 282Q137 225 56 228Z" fill="#4560bc"/>
+ </g>
+ <path d="M67 111Q144 92 227 144L219 282Q154 218 55 223Z" fill="url(#l)"/>
+ <path d="M227 144Q290 87 361 76L393 221Q312 215 219 282Z" fill="url(#r)"/>
+ <path d="M219 282Q223 213 227 144" stroke="#778fde" stroke-width="1.6"/>
+ <path d="M228 144Q270 73 334 51L370 194Q268 214 219 282Z" fill="#b9cbff" stroke="#edf4ff" stroke-width="1.5"/>
+ <path d="M228 144Q245 82 305 39L344 175Q270 209 219 282Z" fill="url(#pg)" stroke="#fff" stroke-width="1.5"/>
+ <path d="M226 145Q177 78 107 81L83 193Q175 197 219 282Z" fill="#d9e3ff" stroke="#fff" stroke-width="1.5"/>
+ <path d="M227 144Q185 67 142 47L116 163Q176 207 219 282Z" fill="url(#pg)" stroke="#fff" stroke-width="1.5"/>
+ <path d="M265 238Q284 222 307 214L330 283 305 274 291 298Z" fill="#ff8454"/>
+ <path d="M266 238Q286 224 307 214L310 226 271 251Z" fill="#bf4725"/>
+ <path d="M229 144C219 107 250 65 235 25C213 65 192 92 187 159Q216 240 219 282Q225 214 229 144Z" fill="#f3f5ff" stroke="#fff" stroke-width="1.5"/>
+ <g stroke="#6b86d2" stroke-width="1.2" stroke-linecap="round">
+  <path d="M247 152Q269 109 301 83M250 163Q274 121 304 96M253 175Q281 132 306 109M255 186Q269 165 287 146"/>
+  <path d="M146 83Q173 106 207 161M143 95Q176 128 203 174M140 107Q157 125 165 136"/>
+ </g>
+ <path d="M26 237C16 301 173 263 290 207Q416 146 427 99" stroke="#f8f9ff" stroke-width="1.75" stroke-linecap="round"/>
+ <circle cx="362" cy="166" r="10.5" fill="#ff8250" stroke="#fff8eb" stroke-width="2.5"/>
+ <circle cx="84" cy="114" r="6" fill="#ffe1ce"/>
+ <path d="M354 46h24m-12-12v24M43 280h14m-7-7v14" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+ <path d="M75 238Q8 229 28 180" stroke="#fee2cd" stroke-width="1.6" stroke-dasharray="4 5"/>
+</svg>

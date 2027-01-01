@@ -1,0 +1,13 @@
+node_modules
+private-photos
+.env*
+*.log
+*.zip
+.git
+samples
+tools
+README.md
+QA.md
+
+backups
+recovered

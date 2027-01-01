@@ -1,0 +1,33 @@
+name: theoremika-courses41
+services:
+  db:
+    image: postgres:17-bookworm
+    environment:
+      POSTGRES_DB: theoremika
+      POSTGRES_USER: theoremika
+      POSTGRES_PASSWORD: local-internal-theoremika
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U theoremika -d theoremika"]
+      interval: 3s
+      timeout: 4s
+      retries: 20
+  app:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://theoremika:local-internal-theoremika@db:5432/theoremika
+      APP_ORIGIN: "http://127.0.0.1:3087"
+      PUBLIC_URL: "http://127.0.0.1:3087"
+      TEST_ACCOUNTS: "0"
+      COURSES_REQUIRED: "1"
+    ports:
+      - "127.0.0.1:3087:3080"
+    volumes:
+      - photos:/data/photos
+volumes:
+  pgdata:
+  photos:

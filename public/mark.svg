@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+ <title>Теоремика</title>
+ <rect x="1" y="1" width="46" height="46" rx="13" fill="#2949DC"/>
+ <path d="M1 34 45.22 7.47A13 13 0 0 1 47 14v20a13 13 0 0 1-13 13H14A13 13 0 0 1 1 34Z" fill="#1835B5"/>
+ <path d="M7 17 35 9l5 4-28 8Z" fill="#d2e4ff"/>
+ <path d="M12 21 40 13v6l-11 3.15V36L22 38V24.15L12 27Z" fill="#fff"/>
+ <path d="M7 17 12 21v6l-5-4Z" fill="#b3ceff"/>
+ <path d="M17 25.55 22 24.15V38l-5-4.25Z" fill="#96b9ff"/>
+ <circle cx="36" cy="31" r="4.3" fill="#ff8454"/>
+</svg>

@@ -1,0 +1,11 @@
+# Use with: docker compose -p theoremika-courses41-demo -f compose.yaml -f compose.demo.yaml up -d --build
+# Separate volumes and separate loopback-only port. Never route demo through a reverse proxy.
+services:
+  app:
+    environment:
+      APP_ORIGIN: "http://127.0.0.1:3088"
+      PUBLIC_URL: "http://127.0.0.1:3088"
+      TEST_ACCOUNTS: "1"
+      LOCAL_DEMO_CONTAINER: "1"
+    ports: !override
+      - "127.0.0.1:3088:3080"

@@ -1,0 +1,21 @@
+# Optional operator job; never enabled by an ordinary classroom launch.
+services:
+  snapshots:
+    image: postgres:17-bookworm
+    entrypoint: ["/bin/bash", "/tools/ops-backup.sh"]
+    command: ["daily"]
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+    environment:
+      PGHOST: db
+      PGUSER: theoremika
+      PGDATABASE: theoremika
+      PGPASSWORD: local-internal-theoremika
+    volumes:
+      - photos:/original:ro
+      - ./tools/ops-backup.sh:/tools/ops-backup.sh:ro
+      - ./backups:/vault
+      - ./recovered:/recovered
+

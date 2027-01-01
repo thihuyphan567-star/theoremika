@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 2,
+  "sourceId": "my-linear-examples",
+  "tasks": [
+    {
+      "externalId": "linear-1",
+      "familyId": "ax-plus-b",
+      "type": "number",
+      "title": "Линейное уравнение · 1",
+      "prompt": "Найди x: 2x + 3 = 5.",
+      "answer": "1",
+      "hint": "Вычти 3 из обеих частей равенства.",
+      "skill": "Линейные уравнения",
+      "minutes": 3
+    },
+    {
+      "externalId": "linear-2",
+      "familyId": "ax-plus-b",
+      "type": "number",
+      "title": "Линейное уравнение · 2",
+      "prompt": "Найди x: 3x + 6 = 15.",
+      "answer": "3",
+      "hint": "Вычти 6 из обеих частей равенства.",
+      "skill": "Линейные уравнения",
+      "minutes": 3
+    },
+    {
+      "externalId": "linear-3",
+      "familyId": "ax-plus-b",
+      "type": "number",
+      "title": "Линейное уравнение · 3",
+      "prompt": "Найди x: 4x + 9 = 29.",
+      "answer": "5",
+      "hint": "Вычти 9 из обеих частей равенства.",
+      "skill": "Линейные уравнения",
+      "minutes": 3
+    },
+    {
+      "externalId": "linear-4",
+      "familyId": "ax-plus-b",
+      "type": "number",
+      "title": "Линейное уравнение · 4",
+      "prompt": "Найди x: 5x + 12 = 47.",
+      "answer": "7",
+      "hint": "Вычти 12 из обеих частей равенства.",
+      "skill": "Линейные уравнения",
+      "minutes": 3
+    },
+    {
+      "externalId": "linear-5",
+      "familyId": "ax-plus-b",
+      "type": "number",
+      "title": "Линейное уравнение · 5",
+      "prompt": "Найди x: 6x + 15 = 69.",
+      "answer": "9",
+      "hint": "Вычти 15 из обеих частей равенства.",
+      "skill": "Линейные уравнения",
+      "minutes": 3
+    },
+    {
+      "externalId": "linear-6",
+      "familyId": "ax-plus-b",
+      "type": "number",
+      "title": "Линейное уравнение · 6",
+      "prompt": "Найди x: 7x + 18 = 95.",
+      "answer": "11",
+      "hint": "Вычти 18 из обеих частей равенства.",
+      "skill": "Линейные уравнения",
+      "minutes": 3
+    }
+  ]
+}
